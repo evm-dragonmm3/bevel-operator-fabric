@@ -184,10 +184,66 @@ spec:
                 type: object
               systemChannel:
                 properties:
+                  config:
+                    properties:
+                      absoluteMaxBytes:
+                        type: integer
+                      applicationCapabilities:
+                        properties:
+                          V2_0:
+                            type: boolean
+                        required:
+                        - V2_0
+                        type: object
+                      batchTimeout:
+                        type: string
+                      channelCapabilities:
+                        properties:
+                          V2_0:
+                            type: boolean
+                        required:
+                        - V2_0
+                        type: object
+                      electionTick:
+                        type: integer
+                      heartbeatTick:
+                        type: integer
+                      maxInflightBlocks:
+                        type: integer
+                      maxMessageCount:
+                        type: integer
+                      ordererCapabilities:
+                        properties:
+                          V2_0:
+                            type: boolean
+                        required:
+                        - V2_0
+                        type: object
+                      preferredMaxBytes:
+                        type: integer
+                      snapshotIntervalSize:
+                        type: integer
+                      tickInterval:
+                        type: string
+                    required:
+                    - absoluteMaxBytes
+                    - applicationCapabilities
+                    - batchTimeout
+                    - channelCapabilities
+                    - electionTick
+                    - heartbeatTick
+                    - maxInflightBlocks
+                    - maxMessageCount
+                    - ordererCapabilities
+                    - preferredMaxBytes
+                    - snapshotIntervalSize
+                    - tickInterval
+                    type: object
                   name:
                     minLength: 3
                     type: string
                 required:
+                - config
                 - name
                 type: object
               tag:
